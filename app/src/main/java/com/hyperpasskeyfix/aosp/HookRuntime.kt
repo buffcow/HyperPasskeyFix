@@ -14,6 +14,7 @@ internal object TargetPackage {
     const val FIDO = "com.fido.asm"
     const val CREDENTIAL_MANAGER = "com.android.credentialmanager"
     const val GMS = "com.google.android.gms"
+    const val EDGE = "com.microsoft.emmx"
 }
 
 /** Shared error handling and lazy DexKit loading for one target process. */

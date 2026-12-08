@@ -46,6 +46,7 @@
 | --- | --- | --- |
 | 密码 `com.miui.passwords` | 需要在不开启云同步的情况下使用小米的通行密钥时 | 一般不用勾，应该没什么人用小米的密码管理吧（） |
 | Google Play 服务 `com.google.android.gms` | 电脑等的扫码连接需要使用来自 Google 密码管理工具的通行密钥时 | 远程扫码认证会由小米FIDO组件转发，而谷歌默认不将其视为可信特权应用，因此需要一个伪装 |
+| Microsoft Edge `com.microsoft.emmx` | 用 Edge 作提供方，且冷启动后的首次通行密钥查询返回空结果时 | 短暂等待后重新查询一次。勾选后需重启 Edge 进程。 |
 
 不需要为了使用 Bitwarden、Edge 或其他第三方提供方而勾选 `com.miui.passwords` 或 `com.google.android.gms`；只有对应场景确实需要时，再单独增加可选作用域。
 

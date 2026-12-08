@@ -51,6 +51,12 @@ class ModuleMain : XposedModule() {
             TargetPackage.GMS -> if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
                 HybridPasskeyHooks(runtime).installForGoogleProvider(param)
             }
+
+            TargetPackage.EDGE -> if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                runtime.attempt("Edge cold-start passkey query retry") {
+                    EdgePasskeyHooks(runtime).install(param.appComponentFactory)
+                }
+            }
         }
     }
 }
